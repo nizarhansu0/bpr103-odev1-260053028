@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim - Sahil Ruhu Kafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="ust-cubuk">
+    <a class="kafe-logo" href="./index.html">Sahil Ruhu</a>
+    <button class="tema-butonu" type="button" aria-label="Temayi degistir">Koyu tema</button>
+    <button class="mobil-menu-butonu" type="button" aria-expanded="false" aria-controls="ana-nav">☰ Sayfalar</button>
+    <nav class="ana-nav" id="ana-nav" aria-label="Ana gezinti">
+      <a href="./index.html">Ana Sayfa</a>
+      <a class="menu-linki" href="./menu.html">Menü <span class="sepet-adedi">0</span></a>
+      <a href="./hakkimizda.html">Hakkımızda</a>
+      <a class="aktif" href="./iletisim.html">İletişim</a>
+    </nav>
+  </header>
+  <main class="iletisim-sayfa">
+    <h1>İletişim ve Masa Ayırtma</h1>
+    <section class="iletisim-bilgileri" aria-labelledby="bilgi-baslik">
+      <h2 id="bilgi-baslik">İletişim bilgileri</h2>
+      <address>Alanya Sahil Yolu, No: 18, Alanya / Antalya</address>
+      <p><a href="tel:+902425555018">+90 242 555 50 18</a></p>
+      <p>Çalışma saatleri: 08.00–23.00</p>
+      <p><a href="mailto:merhaba@sahilruhu.com">merhaba@sahilruhu.com</a></p>
+    </section>
+    <section aria-labelledby="form-baslik">
+      <h2 id="form-baslik">Masa ayırtma formu</h2>
+      <form class="rezervasyon-formu" novalidate>
+        <ul class="form-hatalari" aria-live="polite"></ul>
+        <label for="ad-soyad">Ad Soyad</label>
+        <input id="ad-soyad" name="adSoyad" type="text" required>
+        <label for="eposta">E-posta</label>
+        <input id="eposta" name="eposta" type="email" required>
+        <label for="tarih">Tarih</label>
+        <input id="tarih" name="tarih" type="date" required>
+        <label for="kisi-sayisi">Kişi sayısı</label>
+        <input id="kisi-sayisi" name="kisiSayisi" type="number" min="1" max="12" required>
+        <label for="not">Not</label>
+        <textarea id="not" name="not" rows="4" maxlength="200"></textarea>
+        <p class="not-sayaci">0 / 200</p>
+        <label class="onay-satiri" for="onay"><input id="onay" name="onay" type="checkbox" required> Kişisel verilerimin rezervasyon için kullanılmasını kabul ediyorum.</label>
+        <button class="birincil-buton" type="submit">Rezervasyon talebi gönder</button>
+      </form>
+      <p class="basari-mesaji" aria-live="polite"></p>
+      <section class="son-talepler" aria-labelledby="son-talepler-baslik">
+        <h3 id="son-talepler-baslik">Son taleplerim</h3>
+        <div class="talep-listesi"></div>
+      </section>
+    </section>
+  </main>
+  <footer class="alt-bilgi">
+    <p>Alanya Sahil Yolu, No: 18, Alanya / Antalya</p>
+    <p>Çalışma saatleri: 08.00–23.00</p>
+    <p>BPR103 Ödev 1 | Nezar Han Sarac | 260053028</p>
+  </footer>
+  <script type="module" src="./js/iletisim.js"></script>
+</body>
+</html>

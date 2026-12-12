@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menü - Sahil Ruhu Kafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="ust-cubuk">
+    <a class="kafe-logo" href="./index.html">Sahil Ruhu</a>
+    <button class="tema-butonu" type="button" aria-label="Temayi degistir">Koyu tema</button>
+    <button class="mobil-menu-butonu" type="button" aria-expanded="false" aria-controls="ana-nav">☰ Sayfalar</button>
+    <nav class="ana-nav" id="ana-nav" aria-label="Ana gezinti">
+      <a href="./index.html">Ana Sayfa</a>
+      <a class="aktif menu-linki" href="./menu.html">Menü <span class="sepet-adedi">0</span></a>
+      <a href="./hakkimizda.html">Hakkımızda</a>
+      <a href="./iletisim.html">İletişim</a>
+    </nav>
+  </header>
+  <main class="menu-sayfa">
+    <h1>Menümüz</h1>
+    <section class="menu-icerik" aria-label="Urun listesi ve sepet">
+      <div class="urun-alani">
+        <div class="menu-kontrolleri">
+          <div class="kategori-filtreleri" aria-label="Kategori filtreleri"></div>
+          <button class="vejetaryen-butonu" type="button" aria-pressed="false">Yalnızca vejetaryen</button>
+          <label class="arama-kutusu" for="menu-aramasi">Menüde ara
+            <input id="menu-aramasi" type="search" placeholder="Ürün adı veya açıklama">
+          </label>
+        </div>
+        <p class="menu-ozeti" aria-live="polite"></p>
+        <div class="urun-listesi"></div>
+      </div>
+      <aside class="sepet-kutusu" aria-labelledby="sepet-baslik">
+        <h2 id="sepet-baslik">Sepetim</h2>
+        <div class="sepet-satirlari"></div>
+        <p class="sepet-uyari" aria-live="polite"></p>
+        <div class="sepet-toplam"></div>
+        <button class="sepeti-bosalt-buton" type="button">Sepeti boşalt</button>
+      </aside>
+    </section>
+  </main>
+  <footer class="alt-bilgi">
+    <p>Alanya Sahil Yolu, No: 18, Alanya / Antalya</p>
+    <p>Çalışma saatleri: 08.00–23.00</p>
+    <p>BPR103 Ödev 1 | Nezar Han Sarac | 260053028</p>
+  </footer>
+  <script type="module" src="./js/menu.js"></script>
+</body>
+</html>

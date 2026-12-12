@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımızda - Sahil Ruhu Kafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="ust-cubuk">
+    <a class="kafe-logo" href="./index.html">Sahil Ruhu</a>
+    <button class="tema-butonu" type="button" aria-label="Temayi degistir">Koyu tema</button>
+    <button class="mobil-menu-butonu" type="button" aria-expanded="false" aria-controls="ana-nav">☰ Sayfalar</button>
+    <nav class="ana-nav" id="ana-nav" aria-label="Ana gezinti">
+      <a href="./index.html">Ana Sayfa</a>
+      <a class="menu-linki" href="./menu.html">Menü <span class="sepet-adedi">0</span></a>
+      <a class="aktif" href="./hakkimizda.html">Hakkımızda</a>
+      <a href="./iletisim.html">İletişim</a>
+    </nav>
+  </header>
+  <main class="hakkimizda-sayfa">
+    <h1>Hikâyemiz</h1>
+    <div class="hikaye-duzeni">
+      <article class="hikaye">
+        <p>Sahil Ruhu, 2024 yazında Alanya sahilinde denizin sesini kahvenin kokusuyla buluşturmak için açıldı. <strong>Her misafirimize bir dost gibi</strong> davrandığımız bu küçük mekânı mahalle halkı ve gezginler birlikte büyüttü.</p>
+        <p>Yerli üreticilerden aldığımız malzemelerle hazırladığımız tariflerde <em>mevsim ve tazelik</em> hep önceliğimiz oldu.</p>
+        <img src="./img/galeri/kafe.jpg" alt="Sahil Ruhu kafesinin sıcak iç mekani">
+      </article>
+      <aside class="onemli-tarihler" aria-labelledby="tarih-baslik">
+        <h2 id="tarih-baslik">Önemli tarihler</h2>
+        <p><strong>18 Haziran 2024</strong> - İlk açılış</p>
+        <p><strong>10 Kasım 2024</strong> - Sahil Kahve Festivali</p>
+        <p><strong>22 Haziran 2025</strong> - İlk yıl kutlaması</p>
+      </aside>
+    </div>
+    <section aria-labelledby="yolculuk-baslik">
+      <h2 id="yolculuk-baslik">Bir fincan kahvenin yolculuğu</h2>
+      <ol class="kahve-yolculugu">
+        <li>Yeşil çekirdekler çiftçilerden seçilir.</li><li>Çekirdekler özenle kavrulur.</li><li>Her parti küçük öğütücülerde hazırlanır.</li><li>Demleme sıcaklığı ve süresi ayarlanır.</li><li>Kahve fincana dökülüp misafire sunulur.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="deger-baslik">
+      <h2 id="deger-baslik">Değerlerimiz</h2>
+      <ul class="degerler-listesi"><li>Tazelik</li><li>Sürdürülebilirlik</li><li>Misafirperverlik</li><li>Topluluk</li></ul>
+    </section>
+    <section aria-labelledby="galeri-baslik">
+      <h2 id="galeri-baslik">Galeri</h2>
+      <div class="galeri">
+        <img src="./img/galeri/kafe.jpg" alt="Sahil Ruhu kafesi"><img src="./img/galeri/sahil.jpg" alt="Alanya sahili"><img src="./img/galeri/masa.jpg" alt="Kafenin oturma alanı"><img src="./img/galeri/barista.jpg" alt="Barista kahve hazırlarken"><img src="./img/galeri/tatli.jpg" alt="Taze tatlı seçenekleri"><img src="./img/galeri/sunset.jpg" alt="Sahilde gün batımı">
+      </div>
+    </section>
+    <section aria-labelledby="ekip-baslik">
+      <h2 id="ekip-baslik">Ekibimiz</h2>
+      <div class="ekip-kartlari">
+        <article class="ekip-karti"><img src="./img/ekip/eka.jpg" alt="Lisansli islenmis cizim ile Ece Erdem"><h3>Ece Erdem</h3><p>Kurucu ve Barista</p></article>
+        <article class="ekip-karti"><img src="./img/ekip/kaan.jpg" alt="Lisansli islenmis cizim ile Kaan Demir"><h3>Kaan Demir</h3><p>Mutfak Sorumlusu</p></article>
+        <article class="ekip-karti"><img src="./img/ekip/defne.jpg" alt="Lisansli islenmis cizim ile Defne Kaya"><h3>Defne Kaya</h3><p>Misafir İlişkileri</p></article>
+      </div>
+      <p><a class="sosyal-baglantisi" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Sahil Ruhu Instagram</a></p>
+    </section>
+  </main>
+  <footer class="alt-bilgi">
+    <p>Alanya Sahil Yolu, No: 18, Alanya / Antalya</p>
+    <p>Çalışma saatleri: 08.00–23.00</p>
+    <p>BPR103 Ödev 1 | Nezar Han Sarac | 260053028</p>
+  </footer>
+  <script type="module" src="./js/hakkimizda.js"></script>
+</body>
+</html>

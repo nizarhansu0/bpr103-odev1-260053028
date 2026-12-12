@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Sayfa - Sahil Ruhu Kafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="ust-cubuk">
+    <a class="kafe-logo" href="./index.html">Sahil Ruhu</a>
+    <button class="tema-butonu" type="button" aria-label="Temayi degistir">Koyu tema</button>
+    <button class="mobil-menu-butonu" type="button" aria-expanded="false" aria-controls="ana-nav">☰ Sayfalar</button>
+    <nav class="ana-nav" id="ana-nav" aria-label="Ana gezinti">
+      <a class="aktif" href="./index.html">Ana Sayfa</a>
+      <a class="menu-linki" href="./menu.html">Menü <span class="sepet-adedi">0</span></a>
+      <a href="./hakkimizda.html">Hakkımızda</a>
+      <a href="./iletisim.html">İletişim</a>
+    </nav>
+  </header>
+  <main>
+    <section class="karşılama" aria-labelledby="karşılama-baslik">
+      <div class="karşılama-kutusu">
+        <h1 id="karşılama-baslik">Sahil Ruhu Kafe</h1>
+        <p>Alanya'nın en sakin köşesinde kahve ve deniz keyfi.</p>
+        <div class="karşılama-baglantıları">
+          <a class="birincil-buton" href="./menu.html">Menüyü incele</a>
+          <a class="ikincil-buton" href="./iletisim.html">Masa ayırt</a>
+        </div>
+        <p class="aciklik-rozeti" aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="bolum-kapsayici neden-bolumu" aria-labelledby="neden-baslik">
+      <h2 id="neden-baslik">Neden biz?</h2>
+      <div class="neden-kartlari">
+        <article class="neden-karti"><span aria-hidden="true">☀</span><h3>Deniz manzarası</h3><p>Her masadan sahile uzanan açık ve huzurlu bir görünüm.</p></article>
+        <article class="neden-karti"><span aria-hidden="true">☕</span><h3>Taze demleme</h3><p>Kahvelerimizi günlük kavrulmuş çekirdeklerle özenle hazırlıyoruz.</p></article>
+        <article class="neden-karti"><span aria-hidden="true">♧</span><h3>Doğal seçenekler</h3><p>Vejetaryen tarifler ve mevsim meyveleri menümüzün her köşesinde.</p></article>
+      </div>
+    </section>
+    <section class="bolum-kapsayici" aria-labelledby="gunun-baslik">
+      <h2 id="gunun-baslik">Günün önerisi</h2>
+      <article class="gunun-icerigi">
+        <img class="gunun-gorseli" src="./img/menu/turk-kahvesi.jpg" alt="Günün önerisi">
+        <div class="gunun-bilgisi">
+          <h3 class="gunun-adi"></h3>
+          <p class="gunun-aciklama"></p>
+          <p class="gunun-fiyat"></p>
+          <button class="ikinci-buton baska-oneri" type="button">Başka öner</button>
+        </div>
+      </article>
+    </section>
+    <section class="bolum-kapsayici" aria-labelledby="onekıkan-baslik">
+      <h2 id="onekıkan-baslik">Öne çıkanlar</h2>
+      <div class="one-cikan-listesi"></div>
+    </section>
+  </main>
+  <footer class="alt-bilgi">
+    <p>Alanya Sahil Yolu, No: 18, Alanya / Antalya</p>
+    <p>Çalışma saatleri: 08.00–23.00</p>
+    <p>BPR103 Ödev 1 | Nezar Han Sarac | 260053028</p>
+  </footer>
+  <script type="module" src="./js/anasayfa.js"></script>
+</body>
+</html>
