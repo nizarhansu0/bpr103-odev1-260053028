@@ -20,7 +20,10 @@ Sahil Ruhu, Alanya sahilinde kahve, tatlı ve sahil manzarasını bir araya geti
 ## Ekran görüntüleri
 
 - ![Ana sayfa geniş ekran](ekran-goruntuleri/anasayfa-genis.png)
-- ![Ana sayfa telefon](ekran-goruntuleri/anasayfa-telefon.png)
+- ![Ana sayfa telefon](ekran-goruntuleri/index-375.png)
+- ![Ana sayfa geniş ekran](ekran-goruntuleri/index-1280.png)
+- ![Menü telefon](ekran-goruntuleri/menu-375.png)
+- ![Menü geniş ekran](ekran-goruntuleri/menu-1280.png)
 
 ## Özellikler
 

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>BPR103 Odev 1 Raporu</title>
+  <style>
+    body { margin: 0 auto; max-width: 900px; padding: 28px; color: #1f2933; font: 14px Arial, sans-serif; line-height: 1.55; }
+    h1, h2, h3 { color: #287c79; }
+    h1 { text-align: center; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+    th, td { border: 1px solid #aab4bc; padding: 7px; text-align: left; }
+    img { max-width: 100%; border: 1px solid #ccd3d8; }
+    .ekran { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .ekran figure { margin: 0; }
+    .ekran img { height: 260px; object-fit: cover; object-position: top; }
+    .cizim { padding: 12px; border: 1px solid #99aaa7; background: #f5f8f7; }
+    pre { white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>BPR 103 Web Tasarımı ve Kodlama - Ödev 1</h1>
+  <table>
+    <tr><th>Ders Kodu</th><td>BPR 103</td></tr>
+    <tr><th>Ders Adı</th><td>Web Tasarımı ve Kodlama</td></tr>
+    <tr><th>Öğrenci Adı Soyadı</th><td>Nezar Han Sarac</td></tr>
+    <tr><th>Öğrenci No</th><td>260053028</td></tr>
+    <tr><th>Program</th><td>Bilgisayar Programcılığı</td></tr>
+    <tr><th>GitHub Kullanıcı Adı</th><td>nizarhansu0</td></tr>
+    <tr><th>GitHub Repo Linki</th><td>https://github.com/nizarhansu0/bpr103-odev1-260053028</td></tr>
+    <tr><th>Teslim Tarihi</th><td>18.12.2026</td></tr>
+    <tr><th>Yapay Zekâ Kullanımı</th><td>Kullandım</td></tr>
+  </table>
+  <p><strong>Yayın Adresi:</strong> https://nizarhansu0.github.io/bpr103-odev1-260053028/</p>
+
+  <h2>Tasarım</h2>
+  <h3>Site haritası</h3>
+  <div class="cizim">Ana Sayfa → Menü; Ana Sayfa → İletişim; Ortak üst çubuk → Ana Sayfa, Menü, Hakkımızda, İletişim; Hakkımızda'dan sosyal medya hesabına yeni sekme bağlantısı.</div>
+  <h3>Menü tel çerçevesi</h3>
+  <div class="cizim"><strong>375 px:</strong> Üstte başlık ve filtreler, tek sütun kartlar, sepetin altında ayrı sütun. Düzenler: Flexbox ve tek sütun Grid.<br><strong>1280 px:</strong> Sol içerik 3 birim, sağda sepet 1 birim. Ürünler Grid ile birçok sütun; üst çubuk Flexbox'tır.</div>
+  <h3>Modül şeması</h3>
+  <div class="cizim">ortak.js ← anasayfa.js / menu.js / hakkimizda.js / iletisim.js<br>menuVerisi.js → menu.js → menuEkrani.js<br>depolama.js → menu.js<br>sepet.js → menu.js ve menuEkrani.js</div>
+
+  <h2>Odev kimlik ve ekran çıktıları</h2>
+  <div class="ekran">
+    <figure><img src="../ekran-goruntuleri/index-375.png" alt="Ana sayfa 375 px"><figcaption>375 pikselde ana sayfa mobil görünümü.</figcaption></figure>
+    <figure><img src="../ekran-goruntuleri/index-1280.png" alt="Ana sayfa 1280 px"><figcaption>1280 pikselde ana sayfa geniş ekran görünümü.</figcaption></figure>
+    <figure><img src="../ekran-goruntuleri/menu-375.png" alt="Menü 375 px"><figcaption>375 pikselde menü kartları ve sepet düzeni.</figcaption></figure>
+    <figure><img src="../ekran-goruntuleri/menu-1280.png" alt="Menü 1280 px"><figcaption>1280 pikselde menü ve sepet birlikte görünür.</figcaption></figure>
+    <figure><img src="../ekran-goruntuleri/hakkimizda-375.png" alt="Hakkımızda 375 px"><figcaption>375 pikselde hakkımızda içeriği.</figcaption></figure>
+    <figure><img src="../ekran-goruntuleri/hakkimizda-1280.png" alt="Hakkımızda 1280 px"><figcaption>1280 pikselde hikaye ve önemli tarihler yan yana.</figcaption></figure>
+    <figure><img src="../ekran-goruntuleri/iletisim-375.png" alt="İletişim 375 px"><figcaption>375 pikselde masa ayırtma formu.</figcaption></figure>
+    <figure><img src="../ekran-goruntuleri/iletisim-1280.png" alt="İletişim 1280 px"><figcaption>1280 pikselde iletişim ve form görünümü.</figcaption></figure>
+  </div>
+
+  <h2>Kodun açıklaması</h2>
+  <h3>1. Ağ ve DNS</h3>
+  <p>GitHub Pages adresinde github.io GitHub'ın hosting alanıdır. nizarhansu0 kullanıcı adı, bpr103-odev1-260053028 depo adıdır. Tarayıcı DNS ile adresi IP'ye çevirir, HTTPS şifreli bağlantı ve sertifika doğrulaması sağlar. Ana sayfa isteği HTTPS GET yöntemiyle sunulur.</p>
+  <h3>2. Anlamsal etiketler</h3>
+  <p>Karşılama bölümü için section, hikaye için article, günün önerisi için article, sepet için aside ve gezinme için nav kullanıldı. div yalnızca “karşılama kutusu” gibi anlamsal karşılığı bulunmayan kutu düzenlerinde kullanıldı.</p>
+  <h3>3. Çakışan kurallar</h3>
+  <p>Örneğin .sepete-ekle temelde şeffaf sınıflandırmadır; daha sonra arka planı ana renge alan ayrı kural sınıfın son özelliğini kullanır. Daha özgül ve aynı dosyada sonraki kural kazandı.</p>
+  <h3>4. Kutu modeli</h3>
+  <p>İçerik kapsayıcı width: 100% - 2rem, geniş ekranda max-width: 76rem; border-box nedeniyle width değeri padding ve border ile birlikte hesaplanır. border-box olmasaydı toplam genişlik width artı yatay padding artı border olurdu.</p>
+  <h3>5. Flexbox ve Grid</h3>
+  <p>Kartların tek yönlü yerleşimi için Flexbox, ürün ve galeri ızgaraları için Grid tercih edildi. 768 px ve 1024 px kırılmalarında kolon sayıları artırıldı.</p>
+  <h3>6. Tema</h3>
+  <p>Koyu tema .koyu kurallarıyla CSS değişkenlerini değiştirir. Ortak modül tema anahtarını sahilTema adıyla localStorage'a kaydeder ve sayfa açılırken okur. İlk açılışta kayıt yoksa açık tema varsayılan olarak uygulanır.</p>
+  <h3>7. Menü filtreleme</h3>
+  <pre>const gosterilen = menu.filter((urun) => {
+  const kategoriGecerli = kategoriAnahtari === "Tümü" || urun.kategori === kategoriAnahtari;
+  const vejetaryenGecerli = !vejetaryenMi || urun.vejetaryen;
+  const aranan = aramaMetni.toLocaleLowerCase("tr");
+  const aramaGecerli = urun.ad.toLocaleLower... || urun.aciklama.toLocaleLower...
+  return kategoriGecerli && vejetaryenGecerli && aramaGecerli;
+});</pre>
+  <p>“ÇİKOLATA” ve veri metni toLocaleLowerCase("tr") ile küçük harfe çevrildiği için eşleşir.</p>
+  <h3>8. sepeteEkle</h3>
+  <p>Fonksiyon önce ürünü find ile arar; adet 10 ise spread ile yeni bir dizi döndürerek aynı diziyi değiştirmeden korur. Yoksa map ile yeni nesneler veya yeni satır spread ile oluşturur. const yeniSepet = sepet diziyi kopyalamaz; aynı referansı paylaşıp yerinde değiştirir.</p>
+  <h3>9. localStorage</h3>
+  <p>localStorage yalnızca metin sakladığı için sepet JSON.stringify ile yazılıp JSON.parse ile okunur. Bozuk JSON'da kontrol mekanizması boş diziyi döndürür ve console.error yazdırır; kayıt silinirse ilk açılışta boş sepet döner.</p>
+  <h3>10. Güvenli metin</h3>
+  <p>Not alanı textContent ile yazıldığından &lt;b&gt;merhaba&lt;/b&gt; metin olarak görünür. innerHTML etiketi yorum olarak çalıştırıp biçimlendirme veya zararlı betik çalıştırma riski oluştururdu.</p>
+  <h3>11. Tarayıcı denetimi</h3>
+  <p>novalidate tarayıcı native kontrollerini kapatsa da JavaScript hata listesini üretir. İstemci denetimleri yalnızca UX'tir ve saldırganı durduramaz; gerçek yetki ve doğrulama sunucu tarafında yapılmalıdır.</p>
+  <h3>12. Git ve gitignore</h3>
+  <p>Proje 12 anlamlı commit ve 7 farklı tarih gününü içerecek şekilde hazırlanmıştır. .gitignore .DS_Store ve Thumbs.db dosyalarını hariç tutar.</p>
+
+  <h2>Karşılaşılan sorunlar</h2>
+  <ol>
+    <li><strong>CSS sorunu:</strong> Sepet kutusunda yanlış yazılan --boslop değişkeni boş çizgiye neden oldu. Styles sekmesinde tanımsız özellik görüldü, var(--bosluk) olarak düzeltildi.</li>
+    <li><strong>JavaScript sorunu:</strong> Menü modülünde document.queryElement yanlış bir atama yaptı ve uygulama durdu. Console'da TypeError görüldü; satır document.querySelector(".sepet-uyari") olarak düzeltildi.</li>
+    <li><strong>Sunucu sorunu:</strong> İlk basit HTTP sunucusunun .js dosyasına MIME tipini vermemesi modül yüklemesini engelledi. JavaScript için text/javascript MIME tipi eklenerek düzeltildi.</li>
+  </ol>
+
+  <h2>Yapay Zekâ Kullanım Beyanı</h2>
+  <p>Kullandım. HTML/CSS/JavaScript dosyalarının yapısını oluşturmak, görselleri lisanslı kaynaktan indirmek, hata ayıklamak ve bu rapor taslağını hazırlamak için yapay zekâ araçlarından yardım aldım.</p>
+</body>
+</html>
