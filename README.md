@@ -44,3 +44,8 @@ Tüm görseller Unsplash üzerinden alınmıştır. Unsplash Lisansı: https://u
 - Ekip görselleri: https://unsplash.com
 - Google Fonts Nunito: https://fonts.google.com/specimen/Nunito — SIL Open Font License
 - Google Fonts Playfair Display: https://fonts.google.com/specimen/Playfair+Display — SIL Open Font License
+
+## Proje Durumu
+
+Kod, görüntüler ve modüller GitHub Pages yayını için hazırdır.
+
