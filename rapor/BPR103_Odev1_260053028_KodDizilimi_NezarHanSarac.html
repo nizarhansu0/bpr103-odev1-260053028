@@ -1,0 +1,1604 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><title>Kod Dizilimi</title><style>body{margin:24px auto;max-width:1050px;font:12px Arial,sans-serif;color:#222}h1,h2{color:#287c79}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f7;border:1px solid #ccd3d8;padding:14px;font:11px Consolas,monospace;line-height:1.45}.sayfa{page-break-after:always}</style></head><body><h1>BPR 103 - Kod Dizilimi</h1><p>Ad Soyad: Nezar Han Sarac | Öğrenci No: 260053028</p> <section class="sayfa"><h2>index.html</h2><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;tr&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Ana Sayfa - Sahil Ruhu Kafe&lt;/title&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;./style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header class=&quot;ust-cubuk&quot;&gt;
+    &lt;a class=&quot;kafe-logo&quot; href=&quot;./index.html&quot;&gt;Sahil Ruhu&lt;/a&gt;
+    &lt;button class=&quot;tema-butonu&quot; type=&quot;button&quot; aria-label=&quot;Temayi degistir&quot;&gt;Koyu tema&lt;/button&gt;
+    &lt;button class=&quot;mobil-menu-butonu&quot; type=&quot;button&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;ana-nav&quot;&gt;☰ Sayfalar&lt;/button&gt;
+    &lt;nav class=&quot;ana-nav&quot; id=&quot;ana-nav&quot; aria-label=&quot;Ana gezinti&quot;&gt;
+      &lt;a class=&quot;aktif&quot; href=&quot;./index.html&quot;&gt;Ana Sayfa&lt;/a&gt;
+      &lt;a class=&quot;menu-linki&quot; href=&quot;./menu.html&quot;&gt;Menü &lt;span class=&quot;sepet-adedi&quot;&gt;0&lt;/span&gt;&lt;/a&gt;
+      &lt;a href=&quot;./hakkimizda.html&quot;&gt;Hakkımızda&lt;/a&gt;
+      &lt;a href=&quot;./iletisim.html&quot;&gt;İletişim&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;main&gt;
+    &lt;section class=&quot;karşılama&quot; aria-labelledby=&quot;karşılama-baslik&quot;&gt;
+      &lt;div class=&quot;karşılama-kutusu&quot;&gt;
+        &lt;h1 id=&quot;karşılama-baslik&quot;&gt;Sahil Ruhu Kafe&lt;/h1&gt;
+        &lt;p&gt;Alanya&apos;nın en sakin köşesinde kahve ve deniz keyfi.&lt;/p&gt;
+        &lt;div class=&quot;karşılama-baglantıları&quot;&gt;
+          &lt;a class=&quot;birincil-buton&quot; href=&quot;./menu.html&quot;&gt;Menüyü incele&lt;/a&gt;
+          &lt;a class=&quot;ikincil-buton&quot; href=&quot;./iletisim.html&quot;&gt;Masa ayırt&lt;/a&gt;
+        &lt;/div&gt;
+        &lt;p class=&quot;aciklik-rozeti&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+    &lt;section class=&quot;bolum-kapsayici neden-bolumu&quot; aria-labelledby=&quot;neden-baslik&quot;&gt;
+      &lt;h2 id=&quot;neden-baslik&quot;&gt;Neden biz?&lt;/h2&gt;
+      &lt;div class=&quot;neden-kartlari&quot;&gt;
+        &lt;article class=&quot;neden-karti&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;☀&lt;/span&gt;&lt;h3&gt;Deniz manzarası&lt;/h3&gt;&lt;p&gt;Her masadan sahile uzanan açık ve huzurlu bir görünüm.&lt;/p&gt;&lt;/article&gt;
+        &lt;article class=&quot;neden-karti&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;☕&lt;/span&gt;&lt;h3&gt;Taze demleme&lt;/h3&gt;&lt;p&gt;Kahvelerimizi günlük kavrulmuş çekirdeklerle özenle hazırlıyoruz.&lt;/p&gt;&lt;/article&gt;
+        &lt;article class=&quot;neden-karti&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;♧&lt;/span&gt;&lt;h3&gt;Doğal seçenekler&lt;/h3&gt;&lt;p&gt;Vejetaryen tarifler ve mevsim meyveleri menümüzün her köşesinde.&lt;/p&gt;&lt;/article&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+    &lt;section class=&quot;bolum-kapsayici&quot; aria-labelledby=&quot;gunun-baslik&quot;&gt;
+      &lt;h2 id=&quot;gunun-baslik&quot;&gt;Günün önerisi&lt;/h2&gt;
+      &lt;article class=&quot;gunun-icerigi&quot;&gt;
+        &lt;img class=&quot;gunun-gorseli&quot; src=&quot;./img/menu/turk-kahvesi.jpg&quot; alt=&quot;Günün önerisi&quot;&gt;
+        &lt;div class=&quot;gunun-bilgisi&quot;&gt;
+          &lt;h3 class=&quot;gunun-adi&quot;&gt;&lt;/h3&gt;
+          &lt;p class=&quot;gunun-aciklama&quot;&gt;&lt;/p&gt;
+          &lt;p class=&quot;gunun-fiyat&quot;&gt;&lt;/p&gt;
+          &lt;button class=&quot;ikinci-buton baska-oneri&quot; type=&quot;button&quot;&gt;Başka öner&lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/article&gt;
+    &lt;/section&gt;
+    &lt;section class=&quot;bolum-kapsayici&quot; aria-labelledby=&quot;onekıkan-baslik&quot;&gt;
+      &lt;h2 id=&quot;onekıkan-baslik&quot;&gt;Öne çıkanlar&lt;/h2&gt;
+      &lt;div class=&quot;one-cikan-listesi&quot;&gt;&lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+  &lt;footer class=&quot;alt-bilgi&quot;&gt;
+    &lt;p&gt;Alanya Sahil Yolu, No: 18, Alanya / Antalya&lt;/p&gt;
+    &lt;p&gt;Çalışma saatleri: 08.00–23.00&lt;/p&gt;
+    &lt;p&gt;BPR103 Ödev 1 | Nezar Han Sarac | 260053028&lt;/p&gt;
+  &lt;/footer&gt;
+  &lt;script type=&quot;module&quot; src=&quot;./js/anasayfa.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre></section>
+ <section class="sayfa"><h2>menu.html</h2><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;tr&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Menü - Sahil Ruhu Kafe&lt;/title&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;./style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header class=&quot;ust-cubuk&quot;&gt;
+    &lt;a class=&quot;kafe-logo&quot; href=&quot;./index.html&quot;&gt;Sahil Ruhu&lt;/a&gt;
+    &lt;button class=&quot;tema-butonu&quot; type=&quot;button&quot; aria-label=&quot;Temayi degistir&quot;&gt;Koyu tema&lt;/button&gt;
+    &lt;button class=&quot;mobil-menu-butonu&quot; type=&quot;button&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;ana-nav&quot;&gt;☰ Sayfalar&lt;/button&gt;
+    &lt;nav class=&quot;ana-nav&quot; id=&quot;ana-nav&quot; aria-label=&quot;Ana gezinti&quot;&gt;
+      &lt;a href=&quot;./index.html&quot;&gt;Ana Sayfa&lt;/a&gt;
+      &lt;a class=&quot;aktif menu-linki&quot; href=&quot;./menu.html&quot;&gt;Menü &lt;span class=&quot;sepet-adedi&quot;&gt;0&lt;/span&gt;&lt;/a&gt;
+      &lt;a href=&quot;./hakkimizda.html&quot;&gt;Hakkımızda&lt;/a&gt;
+      &lt;a href=&quot;./iletisim.html&quot;&gt;İletişim&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;main class=&quot;menu-sayfa&quot;&gt;
+    &lt;h1&gt;Menümüz&lt;/h1&gt;
+    &lt;section class=&quot;menu-icerik&quot; aria-label=&quot;Urun listesi ve sepet&quot;&gt;
+      &lt;div class=&quot;urun-alani&quot;&gt;
+        &lt;div class=&quot;menu-kontrolleri&quot;&gt;
+          &lt;div class=&quot;kategori-filtreleri&quot; aria-label=&quot;Kategori filtreleri&quot;&gt;&lt;/div&gt;
+          &lt;button class=&quot;vejetaryen-butonu&quot; type=&quot;button&quot; aria-pressed=&quot;false&quot;&gt;Yalnızca vejetaryen&lt;/button&gt;
+          &lt;label class=&quot;arama-kutusu&quot; for=&quot;menu-aramasi&quot;&gt;Menüde ara
+            &lt;input id=&quot;menu-aramasi&quot; type=&quot;search&quot; placeholder=&quot;Ürün adı veya açıklama&quot;&gt;
+          &lt;/label&gt;
+        &lt;/div&gt;
+        &lt;p class=&quot;menu-ozeti&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;
+        &lt;div class=&quot;urun-listesi&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;aside class=&quot;sepet-kutusu&quot; aria-labelledby=&quot;sepet-baslik&quot;&gt;
+        &lt;h2 id=&quot;sepet-baslik&quot;&gt;Sepetim&lt;/h2&gt;
+        &lt;div class=&quot;sepet-satirlari&quot;&gt;&lt;/div&gt;
+        &lt;p class=&quot;sepet-uyari&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;
+        &lt;div class=&quot;sepet-toplam&quot;&gt;&lt;/div&gt;
+        &lt;button class=&quot;sepeti-bosalt-buton&quot; type=&quot;button&quot;&gt;Sepeti boşalt&lt;/button&gt;
+      &lt;/aside&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+  &lt;footer class=&quot;alt-bilgi&quot;&gt;
+    &lt;p&gt;Alanya Sahil Yolu, No: 18, Alanya / Antalya&lt;/p&gt;
+    &lt;p&gt;Çalışma saatleri: 08.00–23.00&lt;/p&gt;
+    &lt;p&gt;BPR103 Ödev 1 | Nezar Han Sarac | 260053028&lt;/p&gt;
+  &lt;/footer&gt;
+  &lt;script type=&quot;module&quot; src=&quot;./js/menu.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre></section>
+ <section class="sayfa"><h2>hakkimizda.html</h2><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;tr&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Hakkımızda - Sahil Ruhu Kafe&lt;/title&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;./style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header class=&quot;ust-cubuk&quot;&gt;
+    &lt;a class=&quot;kafe-logo&quot; href=&quot;./index.html&quot;&gt;Sahil Ruhu&lt;/a&gt;
+    &lt;button class=&quot;tema-butonu&quot; type=&quot;button&quot; aria-label=&quot;Temayi degistir&quot;&gt;Koyu tema&lt;/button&gt;
+    &lt;button class=&quot;mobil-menu-butonu&quot; type=&quot;button&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;ana-nav&quot;&gt;☰ Sayfalar&lt;/button&gt;
+    &lt;nav class=&quot;ana-nav&quot; id=&quot;ana-nav&quot; aria-label=&quot;Ana gezinti&quot;&gt;
+      &lt;a href=&quot;./index.html&quot;&gt;Ana Sayfa&lt;/a&gt;
+      &lt;a class=&quot;menu-linki&quot; href=&quot;./menu.html&quot;&gt;Menü &lt;span class=&quot;sepet-adedi&quot;&gt;0&lt;/span&gt;&lt;/a&gt;
+      &lt;a class=&quot;aktif&quot; href=&quot;./hakkimizda.html&quot;&gt;Hakkımızda&lt;/a&gt;
+      &lt;a href=&quot;./iletisim.html&quot;&gt;İletişim&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;main class=&quot;hakkimizda-sayfa&quot;&gt;
+    &lt;h1&gt;Hikâyemiz&lt;/h1&gt;
+    &lt;div class=&quot;hikaye-duzeni&quot;&gt;
+      &lt;article class=&quot;hikaye&quot;&gt;
+        &lt;p&gt;Sahil Ruhu, 2024 yazında Alanya sahilinde denizin sesini kahvenin kokusuyla buluşturmak için açıldı. &lt;strong&gt;Her misafirimize bir dost gibi&lt;/strong&gt; davrandığımız bu küçük mekânı mahalle halkı ve gezginler birlikte büyüttü.&lt;/p&gt;
+        &lt;p&gt;Yerli üreticilerden aldığımız malzemelerle hazırladığımız tariflerde &lt;em&gt;mevsim ve tazelik&lt;/em&gt; hep önceliğimiz oldu.&lt;/p&gt;
+        &lt;img src=&quot;./img/galeri/kafe.jpg&quot; alt=&quot;Sahil Ruhu kafesinin sıcak iç mekani&quot;&gt;
+      &lt;/article&gt;
+      &lt;aside class=&quot;onemli-tarihler&quot; aria-labelledby=&quot;tarih-baslik&quot;&gt;
+        &lt;h2 id=&quot;tarih-baslik&quot;&gt;Önemli tarihler&lt;/h2&gt;
+        &lt;p&gt;&lt;strong&gt;18 Haziran 2024&lt;/strong&gt; - İlk açılış&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;10 Kasım 2024&lt;/strong&gt; - Sahil Kahve Festivali&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;22 Haziran 2025&lt;/strong&gt; - İlk yıl kutlaması&lt;/p&gt;
+      &lt;/aside&gt;
+    &lt;/div&gt;
+    &lt;section aria-labelledby=&quot;yolculuk-baslik&quot;&gt;
+      &lt;h2 id=&quot;yolculuk-baslik&quot;&gt;Bir fincan kahvenin yolculuğu&lt;/h2&gt;
+      &lt;ol class=&quot;kahve-yolculugu&quot;&gt;
+        &lt;li&gt;Yeşil çekirdekler çiftçilerden seçilir.&lt;/li&gt;&lt;li&gt;Çekirdekler özenle kavrulur.&lt;/li&gt;&lt;li&gt;Her parti küçük öğütücülerde hazırlanır.&lt;/li&gt;&lt;li&gt;Demleme sıcaklığı ve süresi ayarlanır.&lt;/li&gt;&lt;li&gt;Kahve fincana dökülüp misafire sunulur.&lt;/li&gt;
+      &lt;/ol&gt;
+    &lt;/section&gt;
+    &lt;section aria-labelledby=&quot;deger-baslik&quot;&gt;
+      &lt;h2 id=&quot;deger-baslik&quot;&gt;Değerlerimiz&lt;/h2&gt;
+      &lt;ul class=&quot;degerler-listesi&quot;&gt;&lt;li&gt;Tazelik&lt;/li&gt;&lt;li&gt;Sürdürülebilirlik&lt;/li&gt;&lt;li&gt;Misafirperverlik&lt;/li&gt;&lt;li&gt;Topluluk&lt;/li&gt;&lt;/ul&gt;
+    &lt;/section&gt;
+    &lt;section aria-labelledby=&quot;galeri-baslik&quot;&gt;
+      &lt;h2 id=&quot;galeri-baslik&quot;&gt;Galeri&lt;/h2&gt;
+      &lt;div class=&quot;galeri&quot;&gt;
+        &lt;img src=&quot;./img/galeri/kafe.jpg&quot; alt=&quot;Sahil Ruhu kafesi&quot;&gt;&lt;img src=&quot;./img/galeri/sahil.jpg&quot; alt=&quot;Alanya sahili&quot;&gt;&lt;img src=&quot;./img/galeri/masa.jpg&quot; alt=&quot;Kafenin oturma alanı&quot;&gt;&lt;img src=&quot;./img/galeri/barista.jpg&quot; alt=&quot;Barista kahve hazırlarken&quot;&gt;&lt;img src=&quot;./img/galeri/tatli.jpg&quot; alt=&quot;Taze tatlı seçenekleri&quot;&gt;&lt;img src=&quot;./img/galeri/sunset.jpg&quot; alt=&quot;Sahilde gün batımı&quot;&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+    &lt;section aria-labelledby=&quot;ekip-baslik&quot;&gt;
+      &lt;h2 id=&quot;ekip-baslik&quot;&gt;Ekibimiz&lt;/h2&gt;
+      &lt;div class=&quot;ekip-kartlari&quot;&gt;
+        &lt;article class=&quot;ekip-karti&quot;&gt;&lt;img src=&quot;./img/ekip/eka.jpg&quot; alt=&quot;Lisansli islenmis cizim ile Ece Erdem&quot;&gt;&lt;h3&gt;Ece Erdem&lt;/h3&gt;&lt;p&gt;Kurucu ve Barista&lt;/p&gt;&lt;/article&gt;
+        &lt;article class=&quot;ekip-karti&quot;&gt;&lt;img src=&quot;./img/ekip/kaan.jpg&quot; alt=&quot;Lisansli islenmis cizim ile Kaan Demir&quot;&gt;&lt;h3&gt;Kaan Demir&lt;/h3&gt;&lt;p&gt;Mutfak Sorumlusu&lt;/p&gt;&lt;/article&gt;
+        &lt;article class=&quot;ekip-karti&quot;&gt;&lt;img src=&quot;./img/ekip/defne.jpg&quot; alt=&quot;Lisansli islenmis cizim ile Defne Kaya&quot;&gt;&lt;h3&gt;Defne Kaya&lt;/h3&gt;&lt;p&gt;Misafir İlişkileri&lt;/p&gt;&lt;/article&gt;
+      &lt;/div&gt;
+      &lt;p&gt;&lt;a class=&quot;sosyal-baglantisi&quot; href=&quot;https://www.instagram.com/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Sahil Ruhu Instagram&lt;/a&gt;&lt;/p&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+  &lt;footer class=&quot;alt-bilgi&quot;&gt;
+    &lt;p&gt;Alanya Sahil Yolu, No: 18, Alanya / Antalya&lt;/p&gt;
+    &lt;p&gt;Çalışma saatleri: 08.00–23.00&lt;/p&gt;
+    &lt;p&gt;BPR103 Ödev 1 | Nezar Han Sarac | 260053028&lt;/p&gt;
+  &lt;/footer&gt;
+  &lt;script type=&quot;module&quot; src=&quot;./js/hakkimizda.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre></section>
+ <section class="sayfa"><h2>iletisim.html</h2><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;tr&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;İletişim - Sahil Ruhu Kafe&lt;/title&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+  &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;./style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header class=&quot;ust-cubuk&quot;&gt;
+    &lt;a class=&quot;kafe-logo&quot; href=&quot;./index.html&quot;&gt;Sahil Ruhu&lt;/a&gt;
+    &lt;button class=&quot;tema-butonu&quot; type=&quot;button&quot; aria-label=&quot;Temayi degistir&quot;&gt;Koyu tema&lt;/button&gt;
+    &lt;button class=&quot;mobil-menu-butonu&quot; type=&quot;button&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;ana-nav&quot;&gt;☰ Sayfalar&lt;/button&gt;
+    &lt;nav class=&quot;ana-nav&quot; id=&quot;ana-nav&quot; aria-label=&quot;Ana gezinti&quot;&gt;
+      &lt;a href=&quot;./index.html&quot;&gt;Ana Sayfa&lt;/a&gt;
+      &lt;a class=&quot;menu-linki&quot; href=&quot;./menu.html&quot;&gt;Menü &lt;span class=&quot;sepet-adedi&quot;&gt;0&lt;/span&gt;&lt;/a&gt;
+      &lt;a href=&quot;./hakkimizda.html&quot;&gt;Hakkımızda&lt;/a&gt;
+      &lt;a class=&quot;aktif&quot; href=&quot;./iletisim.html&quot;&gt;İletişim&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;main class=&quot;iletisim-sayfa&quot;&gt;
+    &lt;h1&gt;İletişim ve Masa Ayırtma&lt;/h1&gt;
+    &lt;section class=&quot;iletisim-bilgileri&quot; aria-labelledby=&quot;bilgi-baslik&quot;&gt;
+      &lt;h2 id=&quot;bilgi-baslik&quot;&gt;İletişim bilgileri&lt;/h2&gt;
+      &lt;address&gt;Alanya Sahil Yolu, No: 18, Alanya / Antalya&lt;/address&gt;
+      &lt;p&gt;&lt;a href=&quot;tel:+902425555018&quot;&gt;+90 242 555 50 18&lt;/a&gt;&lt;/p&gt;
+      &lt;p&gt;Çalışma saatleri: 08.00–23.00&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;mailto:merhaba@sahilruhu.com&quot;&gt;merhaba@sahilruhu.com&lt;/a&gt;&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section aria-labelledby=&quot;form-baslik&quot;&gt;
+      &lt;h2 id=&quot;form-baslik&quot;&gt;Masa ayırtma formu&lt;/h2&gt;
+      &lt;form class=&quot;rezervasyon-formu&quot; novalidate&gt;
+        &lt;ul class=&quot;form-hatalari&quot; aria-live=&quot;polite&quot;&gt;&lt;/ul&gt;
+        &lt;label for=&quot;ad-soyad&quot;&gt;Ad Soyad&lt;/label&gt;
+        &lt;input id=&quot;ad-soyad&quot; name=&quot;adSoyad&quot; type=&quot;text&quot; required&gt;
+        &lt;label for=&quot;eposta&quot;&gt;E-posta&lt;/label&gt;
+        &lt;input id=&quot;eposta&quot; name=&quot;eposta&quot; type=&quot;email&quot; required&gt;
+        &lt;label for=&quot;tarih&quot;&gt;Tarih&lt;/label&gt;
+        &lt;input id=&quot;tarih&quot; name=&quot;tarih&quot; type=&quot;date&quot; required&gt;
+        &lt;label for=&quot;kisi-sayisi&quot;&gt;Kişi sayısı&lt;/label&gt;
+        &lt;input id=&quot;kisi-sayisi&quot; name=&quot;kisiSayisi&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;12&quot; required&gt;
+        &lt;label for=&quot;not&quot;&gt;Not&lt;/label&gt;
+        &lt;textarea id=&quot;not&quot; name=&quot;not&quot; rows=&quot;4&quot; maxlength=&quot;200&quot;&gt;&lt;/textarea&gt;
+        &lt;p class=&quot;not-sayaci&quot;&gt;0 / 200&lt;/p&gt;
+        &lt;label class=&quot;onay-satiri&quot; for=&quot;onay&quot;&gt;&lt;input id=&quot;onay&quot; name=&quot;onay&quot; type=&quot;checkbox&quot; required&gt; Kişisel verilerimin rezervasyon için kullanılmasını kabul ediyorum.&lt;/label&gt;
+        &lt;button class=&quot;birincil-buton&quot; type=&quot;submit&quot;&gt;Rezervasyon talebi gönder&lt;/button&gt;
+      &lt;/form&gt;
+      &lt;p class=&quot;basari-mesaji&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;
+      &lt;section class=&quot;son-talepler&quot; aria-labelledby=&quot;son-talepler-baslik&quot;&gt;
+        &lt;h3 id=&quot;son-talepler-baslik&quot;&gt;Son taleplerim&lt;/h3&gt;
+        &lt;div class=&quot;talep-listesi&quot;&gt;&lt;/div&gt;
+      &lt;/section&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+  &lt;footer class=&quot;alt-bilgi&quot;&gt;
+    &lt;p&gt;Alanya Sahil Yolu, No: 18, Alanya / Antalya&lt;/p&gt;
+    &lt;p&gt;Çalışma saatleri: 08.00–23.00&lt;/p&gt;
+    &lt;p&gt;BPR103 Ödev 1 | Nezar Han Sarac | 260053028&lt;/p&gt;
+  &lt;/footer&gt;
+  &lt;script type=&quot;module&quot; src=&quot;./js/iletisim.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre></section>
+ <section class="sayfa"><h2>style.css</h2><pre>/* Degiskenler */
+:root {
+  --ana-renk: #287c79;
+  --ikincil-renk: #ef9f5b;
+  --metin: #263238;
+  --arka-plan: #f7f4ee;
+  --kart-arka-plan: #ffffff;
+  --basari: #218739;
+  --hata: #b93232;
+  --kenar: #d8d4ca;
+  --bosluk: 1rem;
+  --kose: 0.75rem;
+  --golge: 0 0.35rem 1.2rem rgba(38, 50, 56, 0.12);
+}
+
+.koyu {
+  --ana-renk: #74bdb7;
+  --ikincil-renk: #ffbd83;
+  --metin: #edf5f3;
+  --arka-plan: #172523;
+  --kart-arka-plan: #223431;
+  --basari: #73ca85;
+  --hata: #ff7a7a;
+  --kenar: #46615d;
+  --golge: 0 0.35rem 1.2rem rgba(0, 0, 0, 0.32);
+}
+
+/* Temel ayarlar */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--arka-plan);
+  color: var(--metin);
+  font-family: &quot;Nunito&quot;, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Genel ogeler */
+h1,
+h2,
+h3 {
+  font-family: &quot;Playfair Display&quot;, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 1.5rem 0;
+  font-size: 2rem;
+  text-align: center;
+}
+
+h2 {
+  margin: 1.5rem 0 1rem;
+  font-size: 1.55rem;
+}
+
+a {
+  color: var(--ana-renk);
+}
+
+a,
+button,
+input,
+textarea {
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+}
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+  outline: 0.18rem solid var(--ikincil-renk);
+  outline-offset: 0.12rem;
+}
+
+a:hover,
+button:hover {
+  filter: brightness(0.96);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.ust-cubuk {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 4.5rem;
+  padding: 0.65rem var(--bosluk);
+  background: var(--kart-arka-plan);
+  border-bottom: 0.08rem solid var(--kenar);
+  box-shadow: var(--golge);
+}
+
+.kafe-logo {
+  margin-right: auto;
+  color: var(--metin);
+  font-family: &quot;Playfair Display&quot;, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tema-butonu,
+.mobil-menu-butonu,
+.birincil-buton,
+.ikincil-buton,
+.ikinci-buton,
+.sepete-ekle,
+.sepeti-bosalt-buton,
+.vejetaryen-butonu,
+.kategori-filtreleri button,
+.adet-buton,
+.cikar-buton,
+.talepleri-iptal {
+  min-height: 2.5rem;
+  border: 0.08rem solid var(--ana-renk);
+  border-radius: var(--kose);
+  background: transparent;
+  color: var(--metin);
+  font-weight: 700;
+}
+
+.tema-butonu,
+.mobil-menu-butonu {
+  padding: 0.45rem 0.7rem;
+}
+
+.ana-nav {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.ana-nav.acik {
+  display: flex;
+}
+
+.ana-nav a {
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--kose);
+  color: var(--metin);
+  text-decoration: none;
+}
+
+.ana-nav a.aktif {
+  background: var(--ana-renk);
+  color: var(--kart-arka-plan);
+}
+
+.sepet-adedi {
+  display: inline-block;
+  min-width: 1.35rem;
+  padding: 0.05rem 0.35rem;
+  border-radius: 1rem;
+  background: var(--ikincil-renk);
+  color: #263238;
+  text-align: center;
+}
+
+.alt-bilgi {
+  margin-top: 3rem;
+  padding: 1.25rem var(--bosluk);
+  background: var(--kart-arka-plan);
+  border-top: 0.08rem solid var(--kenar);
+  text-align: center;
+}
+
+.alt-bilgi p {
+  margin: 0.25rem 0;
+}
+
+/* Bolumler ve bilesenler */
+.bolum-kapsayici,
+.menu-sayfa,
+.hakkimizda-sayfa,
+.iletisim-sayfa {
+  width: min(100% - 2rem, 76rem);
+  margin-inline: auto;
+}
+
+.karşılama {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--bosluk);
+  background-image: linear-gradient(rgba(13, 47, 45, 0.58), rgba(13, 47, 45, 0.58)), url(&quot;./img/hero.jpg&quot;);
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+}
+
+.karşılama-kutusu {
+  max-width: 42rem;
+  padding: 1.5rem;
+  background: rgba(22, 54, 51, 0.72);
+  border-radius: var(--kose);
+}
+
+.karşılama h1,
+.karşılama p {
+  color: #ffffff;
+}
+
+.karşılama-baglantıları {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.birincil-buton,
+.ikincil-buton,
+.ikinci-buton,
+.sepete-ekle,
+.sepeti-bosalt-buton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 0.9rem;
+  text-decoration: none;
+}
+
+.birincil-buton {
+  background: var(--ikincil-renk);
+  border-color: var(--ikincil-renk);
+  color: #263238;
+}
+
+.ikincil-buton,
+.ikinci-buton {
+  background: var(--kart-arka-plan);
+  color: var(--metin);
+}
+
+.aciklik-rozeti {
+  display: inline-block;
+  margin: 1rem 0 0;
+  padding: 0.35rem 0.75rem;
+  border-radius: 2rem;
+}
+
+.rozet-acik {
+  background: var(--basari);
+  color: #ffffff;
+}
+
+.rozet-kapali {
+  background: var(--hata);
+  color: #ffffff;
+}
+
+.neden-kartlari,
+.ekip-kartlari {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bosluk);
+}
+
+.neden-karti,
+.ekip-karti,
+.urun-karti,
+.gunun-icerigi,
+.sepet-kutusu,
+.one-cikan-kart,
+.talep-karti {
+  background: var(--kart-arka-plan);
+  border: 0.08rem solid var(--kenar);
+  border-radius: var(--kose);
+  box-shadow: var(--golge);
+}
+
+.neden-karti {
+  flex: 1;
+  padding: var(--bosluk);
+  text-align: center;
+}
+
+.neden-karti span {
+  color: var(--ikincil-renk);
+  font-size: 2rem;
+}
+
+.gunun-icerigi {
+  display: grid;
+  gap: var(--bosluk);
+  padding: var(--bosluk);
+}
+
+.gunun-gorseli {
+  width: 100%;
+  height: 15rem;
+  border-radius: var(--kose);
+  object-fit: cover;
+}
+
+.one-cikan-listesi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--bosluk);
+}
+
+.one-cikan-kart {
+  overflow: hidden;
+}
+
+.one-cikan-kart img {
+  width: 100%;
+  height: 10rem;
+  object-fit: cover;
+}
+
+.one-cikan-kart h3,
+.one-cikan-kart p {
+  margin: 0.55rem;
+}
+
+.menu-kontrolleri {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.kategori-filtreleri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.kategori-filtreleri button,
+.vejetaryen-butonu {
+  padding: 0.45rem 0.7rem;
+}
+
+.kategori-filtreleri button.secili,
+.vejetaryen-butonu.secili {
+  background: var(--ana-renk);
+  color: var(--kart-arka-plan);
+}
+
+.arama-kutusu {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 700;
+}
+
+.arama-kutusu input,
+.rezervasyon-formu input,
+.rezervasyon-formu textarea {
+  width: 100%;
+  min-height: 2.8rem;
+  padding: 0.65rem;
+  border: 0.08rem solid var(--kenar);
+  border-radius: var(--kose);
+  background: var(--kart-arka-plan);
+  color: var(--metin);
+}
+
+.urun-listesi {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--bosluk);
+}
+
+.urun-karti {
+  position: relative;
+  overflow: hidden;
+}
+
+.urun-karti img {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.urun-bilgisi {
+  padding: 0.9rem;
+}
+
+.urun-bilgisi h2,
+.urun-bilgisi h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.2rem;
+}
+
+.urun-fiyat {
+  font-weight: 700;
+  color: var(--ana-renk);
+}
+
+.etiket {
+  display: inline-block;
+  margin-right: 0.35rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 1rem;
+  background: var(--ikincil-renk);
+  color: #263238;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.yeni-etiket {
+  position: absolute;
+  top: 0.55rem;
+  left: 0.55rem;
+  z-index: 2;
+  background: var(--hata);
+  color: #ffffff;
+}
+
+.sepete-ekle {
+  width: 100%;
+  margin-top: 0.45rem;
+  background: var(--ana-renk);
+  border-color: var(--ana-renk);
+  color: var(--kart-arka-plan);
+}
+
+.sepet-kutusu {
+  margin-top: 1.5rem;
+  padding: var(--bosluk);
+  height: fit-content;
+}
+
+.sepet-satiri {
+  padding: 0.65rem 0;
+  border-bottom: 0.08rem solid var(--kenar);
+}
+
+.sepet-satiri-baslik,
+.sepet-satiri-islem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.adet-buton,
+.cikar-buton,
+.talepleri-iptal {
+  min-width: 2.2rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.sepet-uyari {
+  min-height: 1.5rem;
+  color: var(--hata);
+  font-weight: 700;
+}
+
+.sepet-toplam p {
+  margin: 0.35rem 0;
+}
+
+.sepeti-bosalt-buton {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.menu-sayfa h1,
+.hakkimizda-sayfa h1,
+.iletisim-sayfa h1 {
+  margin-top: 2rem;
+}
+
+.hikaye-duzeni {
+  display: grid;
+  gap: var(--bosluk);
+}
+
+.hikaye img {
+  width: 100%;
+  max-height: 28rem;
+  margin-top: 1rem;
+  border-radius: var(--kose);
+  object-fit: cover;
+}
+
+.onemli-tarihler {
+  padding: var(--bosluk);
+  background: var(--kart-arka-plan);
+  border-left: 0.25rem solid var(--ikincil-renk);
+  border-radius: var(--kose);
+}
+
+.kahve-yolculugu,
+.degerler-listesi {
+  padding-left: 1.5rem;
+}
+
+.galeri {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--bosluk);
+}
+
+.galeri img {
+  width: 100%;
+  height: 13rem;
+  border: 0.12rem solid transparent;
+  border-radius: var(--kose);
+  object-fit: cover;
+  transition: box-shadow 150ms ease, border-color 150ms ease;
+}
+
+.galeri img:hover {
+  border-color: var(--ikincil-renk);
+  box-shadow: var(--golge);
+}
+
+.ekip-karti {
+  flex: 1;
+  padding: var(--bosluk);
+  text-align: center;
+}
+
+.ekip-karti img {
+  width: 9rem;
+  height: 9rem;
+  margin: 0 auto 0.75rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.iletisim-bilgileri address {
+  font-style: normal;
+}
+
+.rezervasyon-formu {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 40rem;
+  padding: var(--bosluk);
+  background: var(--kart-arka-plan);
+  border-radius: var(--kose);
+}
+
+.rezervasyon-formu label {
+  margin-top: 0.35rem;
+  font-weight: 700;
+}
+
+.rezervasyon-formu .onay-satiri {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.rezervasyon-formu .onay-satiri input {
+  width: 1.1rem;
+  min-height: 1.1rem;
+  margin-top: 0.25rem;
+}
+
+.hatali {
+  border: 0.12rem solid var(--hata) !important;
+  color: var(--hata);
+}
+
+.form-hatalari {
+  margin: 0;
+  padding: 0.75rem 1.5rem;
+  border: 0.08rem solid var(--hata);
+  border-radius: var(--kose);
+  color: var(--hata);
+}
+
+.form-hatalari:empty {
+  display: none;
+}
+
+.not-sayaci {
+  margin: 0;
+  text-align: right;
+}
+
+.basari-mesaji {
+  max-width: 40rem;
+  color: var(--basari);
+  font-weight: 700;
+}
+
+.talep-karti {
+  margin-bottom: 0.75rem;
+  padding: 0.75rem;
+}
+
+.talep-karti p {
+  margin: 0.25rem 0;
+}
+
+/* Medya sorgulari */
+@media (min-width: 768px) {
+  h1 {
+    font-size: 2.6rem;
+  }
+
+  .ust-cubuk {
+    flex-wrap: nowrap;
+  }
+
+  .mobil-menu-butonu {
+    display: none;
+  }
+
+  .ana-nav,
+  .ana-nav.acik {
+    display: flex;
+    width: auto;
+    flex-direction: row;
+  }
+
+  .neden-kartlari,
+  .ekip-kartlari {
+    flex-direction: row;
+  }
+
+  .gunun-icerigi {
+    grid-template-columns: minmax(12rem, 18rem) 1fr;
+  }
+
+  .urun-listesi {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .menu-kontrolleri {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+
+  .arama-kutusu {
+    grid-column: 1 / -1;
+  }
+
+  .hikaye-duzeni {
+    grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr);
+  }
+
+  .galeri {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .menu-icerik {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(17rem, 1fr);
+    align-items: start;
+    gap: 1.5rem;
+  }
+
+  .sepet-kutusu {
+    position: static;
+    margin-top: 0;
+  }
+
+  .urun-listesi {
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  }
+
+  .galeri {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+</pre></section>
+ <section class="sayfa"><h2>anasayfa.js</h2><pre>import { ortakArayuzuHazirla } from &quot;./ortak.js&quot;;
+import { menu } from &quot;./menuVerisi.js&quot;;
+
+ortakArayuzuHazirla();
+
+const acilisSaati = 8;
+const kapanisSaati = 23;
+const rozet = document.querySelector(&quot;.aciklik-rozeti&quot;);
+const simdi = new Date();
+
+if (simdi.getHours() &gt;= acilisSaati &amp;&amp; simdi.getHours() &lt; kapanisSaati) {
+  rozet.textContent = &quot;Şu an açığız&quot;;
+  rozet.classList.add(&quot;rozet-acik&quot;);
+} else {
+  rozet.textContent = `Şu an kapalıyız · ${String(acilisSaati).padStart(2, &quot;0&quot;)}.00&apos;de açılıyoruz`;
+  rozet.classList.add(&quot;rozet-kapali&quot;);
+}
+
+let oncekiUrunId = null;
+function oneriyiDegistir() {
+  let rastgeleUrun = menu[Math.floor(Math.random() * menu.length)];
+  while (rastgeleUrun.id === oncekiUrunId) {
+    rastgeleUrun = menu[Math.floor(Math.random() * menu.length)];
+  }
+  oncekiUrunId = rastgeleUrun.id;
+
+  document.querySelector(&quot;.gunun-gorseli&quot;).src = rastgeleUrun.gorsel;
+  document.querySelector(&quot;.gunun-gorseli&quot;).alt = rastgeleUrun.ad;
+  document.querySelector(&quot;.gunun-adi&quot;).textContent = rastgeleUrun.ad;
+  document.querySelector(&quot;.gunun-aciklama&quot;).textContent = rastgeleUrun.aciklama;
+  document.querySelector(&quot;.gunun-fiyat&quot;).textContent = `${rastgeleUrun.fiyat} TL`;
+}
+
+oneriyiDegistir();
+document.querySelector(&quot;.baska-oneri&quot;).addEventListener(&quot;click&quot;, oneriyiDegistir);
+
+const oneCikanKutusu = document.querySelector(&quot;.one-cikan-listesi&quot;);
+menu.filter((urun) =&gt; urun.yeni).forEach((urun) =&gt; {
+  const kart = document.createElement(&quot;article&quot;);
+  kart.classList.add(&quot;one-cikan-kart&quot;);
+  const gorsel = document.createElement(&quot;img&quot;);
+  gorsel.src = urun.gorsel;
+  gorsel.alt = urun.ad;
+  const ad = document.createElement(&quot;h3&quot;);
+  ad.textContent = urun.ad;
+  const aciklama = document.createElement(&quot;p&quot;);
+  aciklama.textContent = urun.aciklama;
+  const fiyat = document.createElement(&quot;p&quot;);
+  fiyat.textContent = `${urun.fiyat} TL`;
+  kart.append(gorsel, ad, aciklama, fiyat);
+  oneCikanKutusu.append(kart);
+});
+</pre></section>
+ <section class="sayfa"><h2>depolama.js</h2><pre>export function sepetiOku() {
+  try {
+    const kayit = localStorage.getItem(&quot;sahilSepet&quot;);
+    if (!kayit) return [];
+    const deger = JSON.parse(kayit);
+    return Array.isArray(deger) ? deger : [];
+  } catch (hata) {
+    console.error(&quot;Sepet verisi bozuk veya okunamiyor:&quot;, hata);
+    return [];
+  }
+}
+
+export function sepetiKaydet(sepet) {
+  try {
+    localStorage.setItem(&quot;sahilSepet&quot;, JSON.stringify(sepet));
+  } catch (hata) {
+    console.error(&quot;Sepet kaydedilirken hata olustu:&quot;, hata);
+  }
+}
+
+export function filtreyiOku() {
+  try {
+    return localStorage.getItem(&quot;sahilKategori&quot;) || &quot;Tümü&quot;;
+  } catch (hata) {
+    console.error(&quot;Kategori tercihi okunurken hata olustu:&quot;, hata);
+    return &quot;Tümü&quot;;
+  }
+}
+
+export function filtreyiKaydet(kategori) {
+  try {
+    localStorage.setItem(&quot;sahilKategori&quot;, kategori);
+  } catch (hata) {
+    console.error(&quot;Kategori tercihi kaydedilirken hata olustu:&quot;, hata);
+  }
+}
+</pre></section>
+ <section class="sayfa"><h2>hakkimizda.js</h2><pre>import { ortakArayuzuHazirla } from &quot;./ortak.js&quot;;
+
+ortakArayuzuHazirla();
+</pre></section>
+ <section class="sayfa"><h2>iletisim.js</h2><pre>import { ortakArayuzuHazirla } from &quot;./ortak.js&quot;;
+
+ortakArayuzuHazirla();
+
+const form = document.querySelector(&quot;.rezervasyon-formu&quot;);
+const adSoyad = document.querySelector(&quot;#ad-soyad&quot;);
+const eposta = document.querySelector(&quot;#eposta&quot;);
+const tarih = document.querySelector(&quot;#tarih&quot;);
+const kisiSayisi = document.querySelector(&quot;#kisi-sayisi&quot;);
+const not = document.querySelector(&quot;#not&quot;);
+const onay = document.querySelector(&quot;#onay&quot;);
+const hataListesi = document.querySelector(&quot;.form-hatalari&quot;);
+const notSayaci = document.querySelector(&quot;.not-sayaci&quot;);
+const basariMesaji = document.querySelector(&quot;.basari-mesaji&quot;);
+const talepListesi = document.querySelector(&quot;.talep-listesi&quot;);
+
+tarih.min = new Date().toLocaleDateString(&quot;en-CA&quot;);
+
+function talepleriOku() {
+  try {
+    const kayit = localStorage.getItem(&quot;sahilTalepler&quot;);
+    if (!kayit) return [];
+    const talepler = JSON.parse(kayit);
+    return Array.isArray(talepler) ? talepler : [];
+  } catch (hata) {
+    console.error(&quot;Rezervasyon talepleri okunurken hata olustu:&quot;, hata);
+    return [];
+  }
+}
+
+function talepleriKaydet(talepler) {
+  try {
+    localStorage.setItem(&quot;sahilTalepler&quot;, JSON.stringify(talepler));
+  } catch (hata) {
+    console.error(&quot;Rezervasyon talepleri kaydedilirken hata olustu:&quot;, hata);
+  }
+}
+
+function talepleriCiz() {
+  const talepler = talepleriOku();
+  talepListesi.replaceChildren();
+  talepler.slice(0, 5).forEach((talep) =&gt; {
+    const kart = document.createElement(&quot;article&quot;);
+    kart.classList.add(&quot;talep-karti&quot;);
+    const tarihMetni = document.createElement(&quot;p&quot;);
+    tarihMetni.textContent = `Tarih: ${talep.tarih}`;
+    const kisiMetni = document.createElement(&quot;p&quot;);
+    kisiMetni.textContent = `Kişi sayısı: ${talep.kisiSayisi}`;
+    const adMetni = document.createElement(&quot;p&quot;);
+    adMetni.textContent = `Ad Soyad: ${talep.adSoyad}`;
+    kart.append(tarihMetni, kisiMetni, adMetni);
+    if (talep.not) {
+      const notMetni = document.createElement(&quot;p&quot;);
+      notMetni.textContent = `Not: ${talep.not}`;
+      kart.append(notMetni);
+    }
+    const iptalButonu = document.createElement(&quot;button&quot;);
+    iptalButonu.type = &quot;button&quot;;
+    iptalButonu.classList.add(&quot;talepleri-iptal&quot;);
+    iptalButonu.dataset.id = String(talep.id);
+    iptalButonu.textContent = &quot;İptal et&quot;;
+    kart.append(iptalButonu);
+    talepListesi.append(kart);
+  });
+}
+
+not.addEventListener(&quot;input&quot;, () =&gt; {
+  const uzunluk = not.value.length;
+  notSayaci.textContent = `${uzunluk} / 200`;
+  notSayaci.classList.toggle(&quot;hatali&quot;, uzunluk &gt; 200);
+});
+
+form.addEventListener(&quot;submit&quot;, (olay) =&gt; {
+  olay.preventDefault();
+  hataListesi.replaceChildren();
+
+  const alanlar = [adSoyad, eposta, tarih, kisiSayisi, not, onay];
+  alanlar.forEach((alan) =&gt; alan.classList.remove(&quot;hatali&quot;));
+  const hatalar = [];
+
+  const adDegeri = adSoyad.value.trim();
+  const adParcalari = adDegeri.split(/\s+/).filter((parca) =&gt; parca.length &gt; 0);
+  if (adDegeri.length &lt; 5 || adParcalari.length &lt; 2) {
+    hatalar.push(&quot;Ad Soyad en az 5 karakter olmalı ve ad ile soyad içermelidir.&quot;);
+    adSoyad.classList.add(&quot;hatali&quot;);
+  }
+
+  const epostaDegeri = eposta.value.trim();
+  if (!epostaDegeri.includes(&quot;@&quot;) || !epostaDegeri.includes(&quot;.&quot;)) {
+    hatalar.push(&quot;Geçerli bir e-posta adresi giriniz.&quot;);
+    eposta.classList.add(&quot;hatali&quot;);
+  }
+
+  const tarihDegeri = tarih.value.trim();
+  const bugun = new Date().toLocaleDateString(&quot;en-CA&quot;);
+  if (!tarihDegeri) {
+    hatalar.push(&quot;Rezervasyon tarihi boş bırakılamaz.&quot;);
+    tarih.classList.add(&quot;hatali&quot;);
+  } else if (tarihDegeri &lt; bugun) {
+    hatalar.push(&quot;Rezervasyon tarihi bugünden önce olamaz.&quot;);
+    tarih.classList.add(&quot;hatali&quot;);
+  }
+
+  const kisiDegeri = Number(kisiSayisi.value);
+  if (!Number.isInteger(kisiDegeri) || kisiDegeri &lt; 1 || kisiDegeri &gt; 12) {
+    hatalar.push(&quot;Kişi sayısı 1 ile 12 arasında bir tam sayı olmalıdır.&quot;);
+    kisiSayisi.classList.add(&quot;hatali&quot;);
+  }
+
+  const notDegeri = not.value.trim();
+  if (notDegeri.length &gt; 200) {
+    hatalar.push(&quot;Not alanı en fazla 200 karakter olabilir.&quot;);
+    not.classList.add(&quot;hatali&quot;);
+  }
+
+  if (!onay.checked) {
+    hatalar.push(&quot;Kişisel veri kullanım onayı işaretlenmelidir.&quot;);
+    onay.classList.add(&quot;hatali&quot;);
+  }
+
+  if (hatalar.length &gt; 0) {
+    hatalar.forEach((hata) =&gt; {
+      const oge = document.createElement(&quot;li&quot;);
+      oge.textContent = hata;
+      hataListesi.append(oge);
+    });
+    basariMesaji.textContent = &quot;&quot;;
+    return;
+  }
+
+  const talep = {
+    id: Date.now(),
+    adSoyad: adDegeri,
+    eposta: epostaDegeri,
+    tarih: tarihDegeri,
+    kisiSayisi: kisiDegeri,
+    not: notDegeri
+  };
+  const talepler = talepleriOku();
+  talepleriKaydet([talep, ...talepler].slice(0, 5));
+
+  basariMesaji.textContent = `Sayın ${adDegeri}, ${tarihDegeri} tarihi için ${kisiDegeri} kişilik masa talebiniz alındı.`;
+  form.reset();
+  notSayaci.textContent = &quot;0 / 200&quot;;
+  notSayaci.classList.remove(&quot;hatali&quot;);
+  hataListesi.replaceChildren();
+  talepleriCiz();
+});
+
+talepListesi.addEventListener(&quot;click&quot;, (olay) =&gt; {
+  const buton = olay.target.closest(&quot;.talepleri-iptal&quot;);
+  if (!buton) return;
+  const id = Number(buton.dataset.id);
+  const yeniTalepler = talepleriOku().filter((talep) =&gt; talep.id !== id);
+  talepleriKaydet(yeniTalepler);
+  talepleriCiz();
+});
+
+talepleriCiz();
+</pre></section>
+ <section class="sayfa"><h2>menu.js</h2><pre>import { ortakArayuzuHazirla, sepetAdediGuncelle } from &quot;./ortak.js&quot;;
+import { menu } from &quot;./menuVerisi.js&quot;;
+import { sepetiOku, sepetiKaydet, filtreyiOku, filtreyiKaydet } from &quot;./depolama.js&quot;;
+import { sepeteEkle, adetArtir, adetAzalt, urunuCikar } from &quot;./sepet.js&quot;;
+import { filtreButonlariniCiz, menuKartlariniCiz, ozetSatiriniCiz, sepetiCiz } from &quot;./menuEkrani.js&quot;;
+
+ortakArayuzuHazirla();
+
+const urunListesiKutusu = document.querySelector(&quot;.urun-listesi&quot;);
+const kategoriKutu = document.querySelector(&quot;.kategori-filtreleri&quot;);
+const vejetaryenButonu = document.querySelector(&quot;.vejetaryen-butonu&quot;);
+const aramaKutusu = document.querySelector(&quot;#menu-aramasi&quot;);
+const ozetKutu = document.querySelector(&quot;.menu-ozeti&quot;);
+const sepetSatirKutu = document.querySelector(&quot;.sepet-satirlari&quot;);
+const sepetToplamKutu = document.querySelector(&quot;.sepet-toplam&quot;);
+const sepetUyari = document.querySelector(&quot;.sepet-uyari&quot;);
+const sepetiBosaltButonu = document.querySelector(&quot;.sepeti-bosalt-buton&quot;);
+
+let sepet = sepetiOku();
+let seciliKategori = filtreyiOku();
+let vejetaryenMi = false;
+let aramaMetni = &quot;&quot;;
+
+const kategoriler = [&quot;Tümü&quot;, ...new Set(menu.map((urun) =&gt; urun.kategori).map((kategori) =&gt; {
+  if (kategori === &quot;kahve&quot;) return &quot;Kahve&quot;;
+  if (kategori === &quot;soguk-icecek&quot;) return &quot;Soğuk içecek&quot;;
+  if (kategori === &quot;tatli&quot;) return &quot;Tatlı&quot;;
+  return &quot;Atıştırmalık&quot;;
+}))];
+
+function kategoriAnahtariniGetir(gorunenAd) {
+  if (gorunenAd === &quot;Kahve&quot;) return &quot;kahve&quot;;
+  if (gorunenAd === &quot;Soğuk içecek&quot;) return &quot;soguk-icecek&quot;;
+  if (gorunenAd === &quot;Tatlı&quot;) return &quot;tatli&quot;;
+  if (gorunenAd === &quot;Atıştırmalık&quot;) return &quot;atistirmalik&quot;;
+  return &quot;Tümü&quot;;
+}
+
+function listeyiGuncelle() {
+  const kategoriAnahtari = kategoriAnahtariniGetir(seciliKategori);
+  const aranan = aramaMetni.toLocaleLowerCase(&quot;tr&quot;);
+  const gosterilen = menu.filter((urun) =&gt; {
+    const kategoriGecerli = kategoriAnahtari === &quot;Tümü&quot; || urun.kategori === kategoriAnahtari;
+    const vejetaryenGecerli = !vejetaryenMi || urun.vejetaryen;
+    const aramaGecerli = urun.ad.toLocaleLowerCase(&quot;tr&quot;).includes(aranan) || urun.aciklama.toLocaleLowerCase(&quot;tr&quot;).includes(aranan);
+    return kategoriGecerli &amp;&amp; vejetaryenGecerli &amp;&amp; aramaGecerli;
+  });
+
+  urunListesiKutusu.replaceChildren();
+  if (gosterilen.length === 0) {
+    const bosMesaj = document.createElement(&quot;p&quot;);
+    bosMesaj.textContent = &quot;Aradığınız özelliklerde ürün bulunamadı.&quot;;
+    urunListesiKutusu.append(bosMesaj);
+  } else {
+    menuKartlariniCiz(gosterilen, urunListesiKutusu);
+  }
+  ozetSatiriniCiz(gosterilen, ozetKutu);
+}
+
+filtreButonlariniCiz(kategoriler, seciliKategori, kategoriKutu);
+listeyiGuncelle();
+sepetiCiz(sepet, menu, sepetSatirKutu, sepetToplamKutu);
+
+kategoriKutu.addEventListener(&quot;click&quot;, (olay) =&gt; {
+  const buton = olay.target.closest(&quot;button&quot;);
+  if (!buton) return;
+  seciliKategori = buton.dataset.kategori;
+  filtreyiKaydet(seciliKategori);
+  filtreButonlariniCiz(kategoriler, seciliKategori, kategoriKutu);
+  listeyiGuncelle();
+});
+
+vejetaryenButonu.addEventListener(&quot;click&quot;, () =&gt; {
+  vejetaryenMi = !vejetaryenMi;
+  vejetaryenButonu.classList.toggle(&quot;secili&quot;, vejetaryenMi);
+  vejetaryenButonu.setAttribute(&quot;aria-pressed&quot;, String(vejetaryenMi));
+  listeyiGuncelle();
+});
+
+aramaKutusu.addEventListener(&quot;input&quot;, () =&gt; {
+  aramaMetni = aramaKutusu.value;
+  listeyiGuncelle();
+});
+
+urunListesiKutusu.addEventListener(&quot;click&quot;, (olay) =&gt; {
+  const buton = olay.target.closest(&quot;.sepete-ekle&quot;);
+  if (!buton) return;
+  const urunId = Number(buton.dataset.id);
+  const mevcut = sepet.find((satir) =&gt; satir.id === urunId);
+  if (mevcut &amp;&amp; mevcut.adet &gt;= 10) {
+    sepetUyari.textContent = &quot;Bir üründen en fazla 10 adet ekleyebilirsiniz.&quot;;
+    return;
+  }
+  sepet = sepeteEkle(sepet, urunId);
+  sepetUyari.textContent = &quot;&quot;;
+  sepetiKaydet(sepet);
+  sepetiCiz(sepet, menu, sepetSatirKutu, sepetToplamKutu);
+  sepetAdediGuncelle();
+});
+
+sepetSatirKutu.addEventListener(&quot;click&quot;, (olay) =&gt; {
+  const buton = olay.target.closest(&quot;button[data-islem]&quot;);
+  if (!buton) return;
+  const urunId = Number(buton.dataset.id);
+  if (buton.dataset.islem === &quot;arttir&quot;) {
+    const mevcut = sepet.find((satir) =&gt; satir.id === urunId);
+    if (mevcut &amp;&amp; mevcut.adet &gt;= 10) {
+      sepetUyari.textContent = &quot;Bir üründen en fazla 10 adet ekleyebilirsiniz.&quot;;
+      return;
+    }
+    sepet = adetArtir(sepet, urunId);
+  } else if (buton.dataset.islem === &quot;azalt&quot;) {
+    sepet = adetAzalt(sepet, urunId);
+  } else if (buton.dataset.islem === &quot;cikar&quot;) {
+    sepet = urunuCikar(sepet, urunId);
+  }
+  sepetUyari.textContent = &quot;&quot;;
+  sepetiKaydet(sepet);
+  sepetiCiz(sepet, menu, sepetSatirKutu, sepetToplamKutu);
+  sepetAdediGuncelle();
+});
+
+sepetiBosaltButonu.addEventListener(&quot;click&quot;, () =&gt; {
+  sepet = [];
+  sepetUyari.textContent = &quot;&quot;;
+  sepetiKaydet(sepet);
+  sepetiCiz(sepet, menu, sepetSatirKutu, sepetToplamKutu);
+  sepetAdediGuncelle();
+});
+</pre></section>
+ <section class="sayfa"><h2>menuEkrani.js</h2><pre>import { sepetToplami } from &quot;./sepet.js&quot;;
+
+export function urunKartiniOlustur(urun) {
+  const kart = document.createElement(&quot;article&quot;);
+  kart.classList.add(&quot;urun-karti&quot;);
+
+  const gorsel = document.createElement(&quot;img&quot;);
+  gorsel.src = urun.gorsel;
+  gorsel.alt = urun.ad;
+
+  if (urun.yeni) {
+    const yeniEtiket = document.createElement(&quot;span&quot;);
+    yeniEtiket.classList.add(&quot;etiket&quot;, &quot;yeni-etiket&quot;);
+    yeniEtiket.textContent = &quot;Yeni&quot;;
+    kart.append(yeniEtiket);
+  }
+
+  const bilgi = document.createElement(&quot;div&quot;);
+  bilgi.classList.add(&quot;urun-bilgisi&quot;);
+  const ad = document.createElement(&quot;h2&quot;);
+  ad.textContent = urun.ad;
+  const aciklama = document.createElement(&quot;p&quot;);
+  aciklama.textContent = urun.aciklama;
+  const fiyat = document.createElement(&quot;p&quot;);
+  fiyat.classList.add(&quot;urun-fiyat&quot;);
+  fiyat.textContent = `${urun.fiyat} TL`;
+  bilgi.append(ad);
+  if (urun.vejetaryen) {
+    const vejetaryenEtiket = document.createElement(&quot;span&quot;);
+    vejetaryenEtiket.classList.add(&quot;etiket&quot;);
+    vejetaryenEtiket.textContent = &quot;Vejetaryen&quot;;
+    bilgi.append(vejetaryenEtiket);
+  }
+  bilgi.append(aciklama, fiyat);
+
+  const ekleButonu = document.createElement(&quot;button&quot;);
+  ekleButonu.type = &quot;button&quot;;
+  ekleButonu.classList.add(&quot;sepete-ekle&quot;);
+  ekleButonu.dataset.id = String(urun.id);
+  ekleButonu.textContent = &quot;Sepete ekle&quot;;
+  bilgi.append(ekleButonu);
+
+  kart.append(gorsel, bilgi);
+  return kart;
+}
+
+export function menuKartlariniCiz(menu, urunListesiKutusu) {
+  urunListesiKutusu.replaceChildren();
+  menu.forEach((urun) =&gt; {
+    urunListesiKutusu.append(urunKartiniOlustur(urun));
+  });
+}
+
+export function filtreButonlariniCiz(kategoriler, seciliKategori, kutu) {
+  kutu.replaceChildren();
+  kategoriler.forEach((kategori) =&gt; {
+    const buton = document.createElement(&quot;button&quot;);
+    buton.type = &quot;button&quot;;
+    buton.dataset.kategori = kategori;
+    buton.textContent = kategori;
+    if (kategori === seciliKategori) buton.classList.add(&quot;secili&quot;);
+    kutu.append(buton);
+  });
+}
+
+export function ozetSatiriniCiz(gosterilenUrunler, kutu) {
+  if (gosterilenUrunler.length === 0) {
+    kutu.textContent = &quot;0 ürün gösteriliyor&quot;;
+    return;
+  }
+  let enUcuz = gosterilenUrunler[0];
+  for (let i = 1; i &lt; gosterilenUrunler.length; i += 1) {
+    if (gosterilenUrunler[i].fiyat &lt; enUcuz.fiyat) enUcuz = gosterilenUrunler[i];
+  }
+  kutu.textContent = `${gosterilenUrunler.length} ürün gösteriliyor · En uygun: ${enUcuz.ad} (${enUcuz.fiyat} TL)`;
+}
+
+export function sepetiCiz(sepet, menu, satirKutu, toplamKutu) {
+  satirKutu.replaceChildren();
+  if (sepet.length === 0) {
+    const bos = document.createElement(&quot;p&quot;);
+    bos.textContent = &quot;Sepetiniz boş.&quot;;
+    satirKutu.append(bos);
+  } else {
+    sepet.forEach((satir) =&gt; {
+      const urun = menu.find((oge) =&gt; oge.id === satir.id);
+      if (!urun) return;
+      const satirElement = document.createElement(&quot;article&quot;);
+      satirElement.classList.add(&quot;sepet-satiri&quot;);
+
+      const baslik = document.createElement(&quot;div&quot;);
+      baslik.classList.add(&quot;sepet-satiri-baslik&quot;);
+      const ad = document.createElement(&quot;strong&quot;);
+      ad.textContent = urun.ad;
+      const toplam = document.createElement(&quot;span&quot;);
+      toplam.textContent = `${urun.fiyat * satir.adet} TL`;
+      baslik.append(ad, toplam);
+
+      const islem = document.createElement(&quot;div&quot;);
+      islem.classList.add(&quot;sepet-satiri-islem&quot;);
+      const adetGrubu = document.createElement(&quot;div&quot;);
+      const azalt = document.createElement(&quot;button&quot;);
+      azalt.type = &quot;button&quot;;
+      azalt.classList.add(&quot;adet-buton&quot;);
+      azalt.dataset.islem = &quot;azalt&quot;;
+      azalt.dataset.id = String(urun.id);
+      azalt.textContent = &quot;−&quot;;
+      const adet = document.createElement(&quot;span&quot;);
+      adet.textContent = ` Adet: ${satir.adet} `;
+      const arttir = document.createElement(&quot;button&quot;);
+      arttir.type = &quot;button&quot;;
+      arttir.classList.add(&quot;adet-buton&quot;);
+      arttir.dataset.islem = &quot;arttir&quot;;
+      arttir.dataset.id = String(urun.id);
+      arttir.textContent = &quot;+&quot;;
+      adetGrubu.append(azalt, adet, arttir);
+
+      const cikar = document.createElement(&quot;button&quot;);
+      cikar.type = &quot;button&quot;;
+      cikar.classList.add(&quot;cikar-buton&quot;);
+      cikar.dataset.islem = &quot;cikar&quot;;
+      cikar.dataset.id = String(urun.id);
+      cikar.textContent = &quot;Çıkar&quot;;
+      islem.append(adetGrubu, cikar);
+
+      satirElement.append(baslik, islem);
+      satirKutu.append(satirElement);
+    });
+  }
+
+  const toplam = sepetToplami(sepet, menu);
+  toplamKutu.replaceChildren();
+  const adetMetni = document.createElement(&quot;p&quot;);
+  adetMetni.textContent = `Toplam ürün adedi: ${toplam.adet}`;
+  const tutarMetni = document.createElement(&quot;p&quot;);
+  tutarMetni.textContent = `Toplam tutar: ${toplam.tutar} TL`;
+  toplamKutu.append(adetMetni, tutarMetni);
+}
+</pre></section>
+ <section class="sayfa"><h2>menuVerisi.js</h2><pre>export const menu = [
+  { id: 1, ad: &quot;Türk Kahvesi&quot;, kategori: &quot;kahve&quot;, fiyat: 60, aciklama: &quot;Geleneksel fincanlarda köpüklü Türk kahvesi.&quot;, gorsel: &quot;./img/menu/turk-kahvesi.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 2, ad: &quot;Filtre Kahve&quot;, kategori: &quot;kahve&quot;, fiyat: 75, aciklama: &quot;Taze çekilmiş seçkin çekirdeklerden filtre kahve.&quot;, gorsel: &quot;./img/menu/filtre-kahve.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 3, ad: &quot;Cold Brew&quot;, kategori: &quot;kahve&quot;, fiyat: 95, aciklama: &quot;Soğuk demleme yöntemiyle yumuşak ve aromalı kahve.&quot;, gorsel: &quot;./img/menu/cold-brew.jpg&quot;, vejetaryen: true, yeni: true },
+  { id: 4, ad: &quot;Vanilyalı Cappuccino&quot;, kategori: &quot;kahve&quot;, fiyat: 90, aciklama: &quot;Espresso, süt ve hafif vanilya aromasıyla cappuccino.&quot;, gorsel: &quot;./img/menu/cappuccino.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 5, ad: &quot;Ev Yapımı Limonata&quot;, kategori: &quot;soguk-icecek&quot;, fiyat: 70, aciklama: &quot;Nane ve taze limonla ferahlatan limonata.&quot;, gorsel: &quot;./img/menu/limonata.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 6, ad: &quot;Portakal Suyu&quot;, kategori: &quot;soguk-icecek&quot;, fiyat: 65, aciklama: &quot;Günlük sıkılmış tatlı ve doğal portakal suyu.&quot;, gorsel: &quot;./img/menu/portakal-suyu.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 7, ad: &quot;Soğuk Yeşil Çay&quot;, kategori: &quot;soguk-icecek&quot;, fiyat: 80, aciklama: &quot;Buzlu yeşil çay ve limon dilimleriyle serinletir.&quot;, gorsel: &quot;./img/menu/yesil-cay.jpg&quot;, vejetaryen: true, yeni: true },
+  { id: 8, ad: &quot;Çilekli Soda&quot;, kategori: &quot;soguk-icecek&quot;, fiyat: 85, aciklama: &quot;Çilek püresi ve soda ile köpüklü yaz içeceği.&quot;, gorsel: &quot;./img/menu/cilekli-soda.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 9, ad: &quot;Limonlu Cheesecake&quot;, kategori: &quot;tatli&quot;, fiyat: 110, aciklama: &quot;Limon kremalı hafif ve dengeli cheesecake dilimi.&quot;, gorsel: &quot;./img/menu/cheesecake.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 10, ad: &quot;Belçika Çikolata Keki&quot;, kategori: &quot;tatli&quot;, fiyat: 120, aciklama: &quot;Yoğun çikolata kremasıyla ikili çikolata kek.&quot;, gorsel: &quot;./img/menu/cikolata-keki.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 11, ad: &quot;Meyveli Tart&quot;, kategori: &quot;tatli&quot;, fiyat: 105, aciklama: &quot;Mevsim meyveleri ve vanilyalı kremayla tart.&quot;, gorsel: &quot;./img/menu/meyveli-tart.jpg&quot;, vejetaryen: true, yeni: true },
+  { id: 12, ad: &quot;Fındıklı Brownie&quot;, kategori: &quot;tatli&quot;, fiyat: 100, aciklama: &quot;İçi yumuşak, kenarı çıtır fındıklı brownie.&quot;, gorsel: &quot;./img/menu/brownie.jpg&quot;, vejetaryen: false, yeni: false },
+  { id: 13, ad: &quot;Avokadolu Tost&quot;, kategori: &quot;atistirmalik&quot;, fiyat: 125, aciklama: &quot;Avokado, domates ve beyaz peynirle zengin tost.&quot;, gorsel: &quot;./img/menu/tost.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 14, ad: &quot;Tavuklu Sandviç&quot;, kategori: &quot;atistirmalik&quot;, fiyat: 145, aciklama: &quot;Izgara tavuk, marul ve özel soslu sandviç.&quot;, gorsel: &quot;./img/menu/sandvic.jpg&quot;, vejetaryen: false, yeni: false },
+  { id: 15, ad: &quot;Tereyağlı Croissant&quot;, kategori: &quot;atistirmalik&quot;, fiyat: 75, aciklama: &quot;Kat kat ve tereyağlı sabah croissantı.&quot;, gorsel: &quot;./img/menu/croissant.jpg&quot;, vejetaryen: true, yeni: false },
+  { id: 16, ad: &quot;Karışık Kuruyemiş&quot;, kategori: &quot;atistirmalik&quot;, fiyat: 90, aciklama: &quot;Fındık, badem, kaju ve kuru üzüm karışımı.&quot;, gorsel: &quot;./img/menu/kuruyemis.jpg&quot;, vejetaryen: false, yeni: false }
+];
+</pre></section>
+ <section class="sayfa"><h2>ortak.js</h2><pre>export const kimlikSatiri = &quot;BPR103 Ödev 1 | Nezar Han Sarac | 260053028&quot;;
+
+export function ilkIslem() {
+  console.log(kimlikSatiri);
+}
+
+export function sepetAdediOku() {
+  try {
+    const kayit = localStorage.getItem(&quot;sahilSepet&quot;);
+    if (!kayit) return 0;
+    const sepet = JSON.parse(kayit);
+    if (!Array.isArray(sepet)) return 0;
+    return sepet.reduce((toplam, satir) =&gt; toplam + (Number(satir.adet) || 0), 0);
+  } catch (hata) {
+    console.error(&quot;Sepet bilgisi okunurken hata olustu:&quot;, hata);
+    return 0;
+  }
+}
+
+export function sepetAdediGuncelle() {
+  document.querySelectorAll(&quot;.sepet-adedi&quot;).forEach((etiket) =&gt; {
+    etiket.textContent = String(sepetAdediOku());
+  });
+}
+
+export function ortakArayuzuHazirla() {
+  ilkIslem();
+  const vucut = document.body;
+  const temaButonu = document.querySelector(&quot;.tema-butonu&quot;);
+  const mobilButon = document.querySelector(&quot;.mobil-menu-butonu&quot;);
+  const nav = document.querySelector(&quot;.ana-nav&quot;);
+
+  try {
+    const kayitliTema = localStorage.getItem(&quot;sahilTema&quot;);
+    if (kayitliTema === &quot;koyu&quot;) vucut.classList.add(&quot;koyu&quot;);
+  } catch (hata) {
+    console.error(&quot;Tema tercihi okunurken hata olustu:&quot;, hata);
+  }
+
+  if (temaButonu) {
+    temaButonu.textContent = vucut.classList.contains(&quot;koyu&quot;) ? &quot;Açık tema&quot; : &quot;Koyu tema&quot;;
+    temaButonu.addEventListener(&quot;click&quot;, () =&gt; {
+      vucut.classList.toggle(&quot;koyu&quot;);
+      const koyuMi = vucut.classList.contains(&quot;koyu&quot;);
+      temaButonu.textContent = koyuMi ? &quot;Açık tema&quot; : &quot;Koyu tema&quot;;
+      try {
+        localStorage.setItem(&quot;sahilTema&quot;, koyuMi ? &quot;koyu&quot; : &quot;acik&quot;);
+      } catch (hata) {
+        console.error(&quot;Tema tercihi kaydedilirken hata olustu:&quot;, hata);
+      }
+    });
+  }
+
+  if (mobilButon &amp;&amp; nav) {
+    mobilButon.addEventListener(&quot;click&quot;, () =&gt; {
+      const acikMi = nav.classList.toggle(&quot;acik&quot;);
+      mobilButon.setAttribute(&quot;aria-expanded&quot;, String(acikMi));
+    });
+  }
+
+  sepetAdediGuncelle();
+}
+</pre></section>
+ <section class="sayfa"><h2>sepet.js</h2><pre>export function sepeteEkle(sepet, urunId) {
+  const mevcut = sepet.find((satir) =&gt; satir.id === urunId);
+  if (mevcut &amp;&amp; mevcut.adet &gt;= 10) return [...sepet];
+  if (mevcut) {
+    return sepet.map((satir) =&gt; satir.id === urunId ? { ...satir, adet: satir.adet + 1 } : { ...satir });
+  }
+  return [...sepet, { id: urunId, adet: 1 }];
+}
+
+export function adetArtir(sepet, urunId) {
+  return sepet.map((satir) =&gt; {
+    if (satir.id !== urunId) return { ...satir };
+    if (satir.adet &gt;= 10) return { ...satir };
+    return { ...satir, adet: satir.adet + 1 };
+  });
+}
+
+export function adetAzalt(sepet, urunId) {
+  return sepet
+    .map((satir) =&gt; satir.id === urunId ? { ...satir, adet: satir.adet - 1 } : { ...satir })
+    .filter((satir) =&gt; satir.adet &gt; 0);
+}
+
+export function urunuCikar(sepet, urunId) {
+  return sepet.filter((satir) =&gt; satir.id !== urunId).map((satir) =&gt; ({ ...satir }));
+}
+
+export function sepetToplami(sepet, menu) {
+  let adet = 0;
+  let tutar = 0;
+  sepet.forEach((satir) =&gt; {
+    const urun = menu.find((oge) =&gt; oge.id === satir.id);
+    if (urun) {
+      adet += satir.adet;
+      tutar += urun.fiyat * satir.adet;
+    }
+  });
+  return { adet, tutar };
+}
+</pre></section>
+ </body></html>
